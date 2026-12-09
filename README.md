@@ -6,7 +6,7 @@
 
 | Участник | Группа | Kaggle username | Что делал |
 |---|---|---|---|
-| **Степан Скиба** |  | stepanskiba | `FINAL_HW2_Kaggle_SkibaS.ipynb` — финальное решение: directed GraphSAGE + DGI, 163 pair-фичи, LightGBM, перебор листьев/деревьев, 5 seed. |
+| **Степан Скиба** | S4202 | stepanskiba | `FINAL_HW2_Kaggle_SkibaS.ipynb` — финальное решение: directed GraphSAGE + DGI, 163 pair-фичи, LightGBM, перебор листьев/деревьев, 5 seed. |
 | **Дарья Насонова** | S4201 | astreaaa | `HW2_Kaggle_НасоноваД.ipynb` — 160 pair-признаков (окна 7–180 дн., SVD, Adamic-Adar, Jaccard, two-hop), синтетические срезы на прошлых cutoff'ах, HistGradientBoosting, 5 seed. |
 | **София Олейник** | S4201 | sofiaoleynik | `HW2_Kaggle_ОлейникСС.ipynb` — GraphSAGE + DGI + hard negatives, GCN/SAGE/GAT-экстракторы, расширенные фичи (temporal, structural, cluster, role, spectral, interval, popularity), стекинг 7 моделей. |
 
