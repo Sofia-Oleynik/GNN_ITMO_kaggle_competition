@@ -4,11 +4,11 @@
 
 ## Состав и вклад
 
-| Участник | Что делал |
-|---|---|
-| **Степан Скиба** | `FINAL_HW2_Kaggle_SkibaS.ipynb` — финальное решение: directed GraphSAGE + DGI, 163 pair-фичи, LightGBM, перебор листьев/деревьев, 5 seed. |
-| **Дарья Насонова** | `HW2_Kaggle_НасоноваД.ipynb` — 160 pair-признаков (окна 7–180 дн., SVD, Adamic-Adar, Jaccard, two-hop), синтетические срезы на прошлых cutoff'ах, HistGradientBoosting, 5 seed. |
-| **София Олейник** | `HW2_Kaggle_ОлейникСС.ipynb` — GraphSAGE + DGI + hard negatives, GCN/SAGE/GAT-экстракторы, расширенные фичи (temporal, structural, cluster, role, spectral, interval, popularity), стекинг 7 моделей. |
+| Участник | Группа | Kaggle username | Что делал |
+|---|---|---|---|
+| **Степан Скиба** |  | stepanskiba | `FINAL_HW2_Kaggle_SkibaS.ipynb` — финальное решение: directed GraphSAGE + DGI, 163 pair-фичи, LightGBM, перебор листьев/деревьев, 5 seed. |
+| **Дарья Насонова** |  | astreaaa  | `HW2_Kaggle_НасоноваД.ipynb` — 160 pair-признаков (окна 7–180 дн., SVD, Adamic-Adar, Jaccard, two-hop), синтетические срезы на прошлых cutoff'ах, HistGradientBoosting, 5 seed. |
+| **София Олейник** | S4201 | sofiaoleynik | `HW2_Kaggle_ОлейникСС.ipynb` — GraphSAGE + DGI + hard negatives, GCN/SAGE/GAT-экстракторы, расширенные фичи (temporal, structural, cluster, role, spectral, interval, popularity), стекинг 7 моделей. |
 
 ## Валидация и защита от утечек
 
@@ -61,6 +61,8 @@
 ## Анализ финального решения
 
 30-дневное окно частично непредсказуемо по прошлой истории: даже активные пары не всегда взаимодействуют в следующем месяце, часть сигнала — шум разметки. Кандидаты подобраны 1:3, что ограничивает AUC. Дальше нужны либо внешние признаки (запрещены условиями), либо разные горизонты для разных типов пар.
+
+Финальное решение даёт private ROC-AUC 0.81392 против 0.69319 у baseline starter.ipynb — прирост +0.1207. Baseline — логистическая регрессия на 16 признаках; наш финал — directed GraphSAGE + DGI, 163 расширенные pair-фичи и LightGBM с 15 листьями / 350 деревьями.
 
 ## Воспроизводимость
 
